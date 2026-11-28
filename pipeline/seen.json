@@ -2,6 +2,7 @@
   "seen": {
     "03d2b9985ad32658705f0b2e52a34f0687315f39": "2026-11-28",
     "0881f631a42cefa327b889961f4af0c51178a767": "2026-11-28",
+    "e9b273c6aa7358fcd259eec00de94f8712454ff3": "2026-11-28",
     "a454cab7b16fc4a3da96b477465612c0a4a3004e": "2026-11-27",
     "e7facb46a814c91e2c29382afc60e8cf40ff262a": "2026-11-27",
     "9899cc8c6235f7cfb71c4da481f26a6d280a8cf0": "2026-11-27",
@@ -1805,6 +1806,10 @@
     "450": {
       "kind": "photo",
       "text": "🏆 <b>Baikal Falcons suffer first defeat of the season in Russian bandy championship</b>\n\nThe Baikal Falcons team recorded their first loss of the season in the Russian bandy championship, marking a turning point in their campaign.\n\nSource: <a href=\"https://ria.ru/20261128/chempionat-2134580550.html\">RIA Novosti</a>"
+    },
+    "451": {
+      "kind": "photo",
+      "text": "⚠️ <b>Air strike at Myanmar wedding venue kills at least 21</b>\n\nA rights group reports that at least 21 people were killed when Myanmar&#x27;s military struck a wedding venue. The attack highlights the ongoing civilian toll in the conflict.\n\nSource: <a href=\"https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss\">Al Jazeera</a>"
     }
   }
 }
