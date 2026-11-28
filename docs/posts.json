@@ -1,11 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-11-28T19:47:22+03:00",
+  "updated_at": "2026-11-29T02:35:23+03:00",
   "channel": {
     "name": "Daily News Digest",
     "url": "https://t.me/daily_news_digest_en"
   },
   "posts": [
+    {
+      "id": 452,
+      "date": "2026-11-28",
+      "time": "21:01",
+      "title": "Argentina fails to block oil drilling near Falklands",
+      "preview": "A UK-Israeli joint venture is set to begin oil and gas exploration near the Falkland Islands despite Argentina's legal challenge over sovereignty. The South American nation…",
+      "tags": [
+        "#worldnews",
+        "#conflict"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest_en/452",
+      "src": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss"
+    },
     {
       "id": 451,
       "date": "2026-11-28",
