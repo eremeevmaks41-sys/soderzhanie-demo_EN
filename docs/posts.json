@@ -1,11 +1,26 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T10:05:43+03:00",
+  "updated_at": "2026-11-29T19:53:48+03:00",
   "channel": {
     "name": "Daily News Digest",
     "url": "https://t.me/daily_news_digest_en"
   },
   "posts": [
+    {
+      "id": 454,
+      "date": "2026-11-29",
+      "time": "19:04",
+      "title": "Canada's Finance Minister Says Country Building Bridges Abroad Amid US Trade War",
+      "preview": "Canada's Finance Minister Dominic LeBlanc says the country is strengthening international partnerships as the ongoing US trade war continues, positioning Canada as a reliable…",
+      "tags": [
+        "#worldnews",
+        "#politics",
+        "#economy"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest_en/454",
+      "src": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/11/29/canadian-fm-were-entering-this-new-world-in-a-position-of-strength?traffic_source=rss"
+    },
     {
       "id": 453,
       "date": "2026-11-29",
