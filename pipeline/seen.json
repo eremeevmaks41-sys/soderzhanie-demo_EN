@@ -1,5 +1,6 @@
 {
   "seen": {
+    "e71aef74e946f26cb2daf5b289ffc116360c2479": "2026-11-29",
     "03d2b9985ad32658705f0b2e52a34f0687315f39": "2026-11-28",
     "0881f631a42cefa327b889961f4af0c51178a767": "2026-11-28",
     "e9b273c6aa7358fcd259eec00de94f8712454ff3": "2026-11-28",
@@ -1815,6 +1816,10 @@
     "452": {
       "kind": "photo",
       "text": "🌍 <b>Argentina fails to block oil drilling near Falklands</b>\n\nA UK-Israeli joint venture is set to begin oil and gas exploration near the Falkland Islands despite Argentina&#x27;s legal challenge over sovereignty. The South American nation sought to halt the project as part of its ongoing territorial claim.\n\nSource: <a href=\"https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&amp;at_campaign=rss\">BBC</a>"
+    },
+    "453": {
+      "kind": "photo",
+      "text": "💰 <b>Ministry of Labor reveals number of Russians eligible for new family payment</b>\n\nThe Ministry of Labor has disclosed the number of Russian citizens who will receive the new family payment, as part of the country&#x27;s ongoing social support measures.\n\nSource: <a href=\"https://ria.ru/20261129/mintrud-2134694007.html\">RIA Novosti</a>"
     }
   }
 }
