@@ -1,5 +1,6 @@
 {
   "seen": {
+    "686c56d210adfa32e28c3752f71a5711b68c0f0b": "2026-11-30",
     "e71aef74e946f26cb2daf5b289ffc116360c2479": "2026-11-29",
     "7c2a2ede6e54190e57222d4bb0417c2f842fe5ad": "2026-11-29",
     "2a7c6b1e6aa17145666ee76a65e513f5cfbea458": "2026-11-29",
@@ -1830,6 +1831,10 @@
     "455": {
       "kind": "photo",
       "text": "🌍 <b>Netanyahu and Eisenkot hold talks amid deep rifts</b>\n\nIsraeli caretaker Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot met to discuss substantial differences, but no further talks are planned, according to reports.\n\nSource: <a href=\"https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&amp;at_campaign=rss\">BBC</a>"
+    },
+    "456": {
+      "kind": "photo",
+      "text": "🏭 <b>Anohin and Krouy inspect Vyazemsky machine-building plant</b>\n\nA delegation led by First Deputy Prime Minister Andrei Belousov inspected the Vyazemsky Machine-Building Plant in Smolensk Region, focusing on defense industry production capabilities.\n\nSource: <a href=\"https://ria.ru/20261130/zavod-2134835382.html\">RIA Novosti</a>"
     }
   }
 }

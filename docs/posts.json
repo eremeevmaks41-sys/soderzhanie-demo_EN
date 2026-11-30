@@ -1,11 +1,26 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T02:57:24+03:00",
+  "updated_at": "2026-11-30T10:54:03+03:00",
   "channel": {
     "name": "Daily News Digest",
     "url": "https://t.me/daily_news_digest_en"
   },
   "posts": [
+    {
+      "id": 456,
+      "date": "2026-11-30",
+      "time": "10:49",
+      "title": "Anohin and Krouy inspect Vyazemsky machine-building plant",
+      "preview": "A delegation led by First Deputy Prime Minister Andrei Belousov inspected the Vyazemsky Machine-Building Plant in Smolensk Region, focusing on defense industry production…",
+      "tags": [
+        "#russia",
+        "#politics",
+        "#society"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest_en/456",
+      "src": "https://ria.ru/20261130/zavod-2134835382.html"
+    },
     {
       "id": 454,
       "date": "2026-11-29",
