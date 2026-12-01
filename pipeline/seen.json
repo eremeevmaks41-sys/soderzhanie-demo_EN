@@ -1,5 +1,6 @@
 {
   "seen": {
+    "4e11e9cb382458d7b65291840e6b58e057ed69d1": "2026-12-01",
     "686c56d210adfa32e28c3752f71a5711b68c0f0b": "2026-11-30",
     "807c4dbbed34f2f3d8c4e15d184d40cc26b25ae8": "2026-11-30",
     "e71aef74e946f26cb2daf5b289ffc116360c2479": "2026-11-29",
@@ -1840,6 +1841,10 @@
     "457": {
       "kind": "photo",
       "text": "⚖️ <b>Poland&#x27;s president blocks abortion restriction easing</b>\n\nPresident Andrzej Duda vetoed two bills that would have permitted abortions in cases of foetal abnormalities and decriminalised assistance in obtaining an abortion, maintaining the country&#x27;s strict laws.\n\nSource: <a href=\"https://www.aljazeera.com/news/2026/11/30/polands-president-blocks-bid-to-ease-restrictions-on-abortion?traffic_source=rss\">Al Jazeera</a>"
+    },
+    "458": {
+      "kind": "text",
+      "text": "🏛️ <b>Gosuslugi to launch burial plot selection service in 2027</b>\n\nThe Ministry of Digital Development says reports about the service launch in 21 regions starting December 1 are unfounded. The service is planned for introduction in 2027.\n\nSource: <a href=\"https://tass.ru/obschestvo/28372503\">TASS</a>"
     }
   }
 }

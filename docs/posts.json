@@ -1,11 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T00:11:53+03:00",
+  "updated_at": "2026-12-01T13:39:15+03:00",
   "channel": {
     "name": "Daily News Digest",
     "url": "https://t.me/daily_news_digest_en"
   },
   "posts": [
+    {
+      "id": 458,
+      "date": "2026-12-01",
+      "time": "13:35",
+      "title": "Gosuslugi to launch burial plot selection service in 2027",
+      "preview": "The Ministry of Digital Development says reports about the service launch in 21 regions starting December 1 are unfounded. The service is planned for introduction in 2027.",
+      "tags": [
+        "#russia",
+        "#society"
+      ],
+      "kind": "text",
+      "url": "https://t.me/daily_news_digest_en/458",
+      "src": "https://tass.ru/obschestvo/28372503"
+    },
     {
       "id": 457,
       "date": "2026-11-30",
