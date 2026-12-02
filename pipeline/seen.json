@@ -1,5 +1,6 @@
 {
   "seen": {
+    "89863cd34ad1cf39a4df465563d892a4cdc382b8": "2026-12-02",
     "4e11e9cb382458d7b65291840e6b58e057ed69d1": "2026-12-01",
     "686c56d210adfa32e28c3752f71a5711b68c0f0b": "2026-11-30",
     "807c4dbbed34f2f3d8c4e15d184d40cc26b25ae8": "2026-11-30",
@@ -1845,6 +1846,10 @@
     "458": {
       "kind": "text",
       "text": "🏛️ <b>Gosuslugi to launch burial plot selection service in 2027</b>\n\nThe Ministry of Digital Development says reports about the service launch in 21 regions starting December 1 are unfounded. The service is planned for introduction in 2027.\n\nSource: <a href=\"https://tass.ru/obschestvo/28372503\">TASS</a>"
+    },
+    "459": {
+      "kind": "text",
+      "text": "⚖️ <b>Iraq warns of force against Iran-aligned groups</b>\n\nIraq&#x27;s National Security Advisor Qasim al-Araji stated that Baghdad has conveyed to Tehran that the future of the country belongs to Iraq, amid tensions with Iran-backed factions.\n\nSource: <a href=\"https://tass.ru/mezhdunarodnaya-panorama/28376571\">TASS</a>"
     }
   }
 }

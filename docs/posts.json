@@ -1,11 +1,26 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T13:39:15+03:00",
+  "updated_at": "2026-12-02T13:40:48+03:00",
   "channel": {
     "name": "Daily News Digest",
     "url": "https://t.me/daily_news_digest_en"
   },
   "posts": [
+    {
+      "id": 459,
+      "date": "2026-12-02",
+      "time": "13:38",
+      "title": "Iraq warns of force against Iran-aligned groups",
+      "preview": "Iraq's National Security Advisor Qasim al-Araji stated that Baghdad has conveyed to Tehran that the future of the country belongs to Iraq, amid tensions with Iran-backed factions.",
+      "tags": [
+        "#russia",
+        "#politics",
+        "#conflict"
+      ],
+      "kind": "text",
+      "url": "https://t.me/daily_news_digest_en/459",
+      "src": "https://tass.ru/mezhdunarodnaya-panorama/28376571"
+    },
     {
       "id": 458,
       "date": "2026-12-01",
