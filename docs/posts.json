@@ -1,11 +1,26 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T13:40:48+03:00",
+  "updated_at": "2026-12-03T17:58:36+03:00",
   "channel": {
     "name": "Daily News Digest",
     "url": "https://t.me/daily_news_digest_en"
   },
   "posts": [
+    {
+      "id": 460,
+      "date": "2026-12-03",
+      "time": "17:51",
+      "title": "Russian army strikes two power substations and a data center in Kyiv Oblast",
+      "preview": "Russian forces targeted two power substations and a data center in Kyiv Oblast, causing damage and disrupting supplies. Details on casualties and the extent of infrastructure…",
+      "tags": [
+        "#russia",
+        "#conflict",
+        "#incidents"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest_en/460",
+      "src": "https://www.vedomosti.ru/politics/news/2026/12/03/1417832-udarila-po-dvum-elektpropodstantsiyam"
+    },
     {
       "id": 459,
       "date": "2026-12-02",

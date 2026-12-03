@@ -1,5 +1,6 @@
 {
   "seen": {
+    "a0acf8afa5bb575cdc47dad15a1626870e08d7dc": "2026-12-03",
     "89863cd34ad1cf39a4df465563d892a4cdc382b8": "2026-12-02",
     "4e11e9cb382458d7b65291840e6b58e057ed69d1": "2026-12-01",
     "686c56d210adfa32e28c3752f71a5711b68c0f0b": "2026-11-30",
@@ -1850,6 +1851,10 @@
     "459": {
       "kind": "text",
       "text": "⚖️ <b>Iraq warns of force against Iran-aligned groups</b>\n\nIraq&#x27;s National Security Advisor Qasim al-Araji stated that Baghdad has conveyed to Tehran that the future of the country belongs to Iraq, amid tensions with Iran-backed factions.\n\nSource: <a href=\"https://tass.ru/mezhdunarodnaya-panorama/28376571\">TASS</a>"
+    },
+    "460": {
+      "kind": "photo",
+      "text": "⚠️ <b>Russian army strikes two power substations and a data center in Kyiv Oblast</b>\n\nRussian forces targeted two power substations and a data center in Kyiv Oblast, causing damage and disrupting supplies. Details on casualties and the extent of infrastructure damage are still being clarified.\n\nSource: <a href=\"https://www.vedomosti.ru/politics/news/2026/12/03/1417832-udarila-po-dvum-elektpropodstantsiyam\">Vedomosti</a>"
     }
   }
 }
