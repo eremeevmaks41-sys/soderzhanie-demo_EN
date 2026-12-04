@@ -1,6 +1,7 @@
 {
   "seen": {
     "eb112e5c67812b55c6cf62c8017f1e8dd040a335": "2026-12-04",
+    "0238f1b6cb2cfab4732e2e51560464c000b95748": "2026-12-04",
     "a0acf8afa5bb575cdc47dad15a1626870e08d7dc": "2026-12-03",
     "89863cd34ad1cf39a4df465563d892a4cdc382b8": "2026-12-02",
     "4e11e9cb382458d7b65291840e6b58e057ed69d1": "2026-12-01",
@@ -1860,6 +1861,10 @@
     "461": {
       "kind": "photo",
       "text": "🌐 <b>Kiryenko calls for digitization of cultural heritage sites to train AI</b>\n\nAndrey Kiryenko has urged the digitization of cultural heritage objects. The initiative aims to provide high-quality data for training artificial intelligence systems.\n\nSource: <a href=\"https://ria.ru/20261204/kirienko-2136085197.html\">RIA Novosti</a>"
+    },
+    "462": {
+      "kind": "photo",
+      "text": "⚠️ <b>Five killed in explosion at Russian nuclear centre, officials say</b>\n\nFive people were killed in an explosion at a Russian nuclear weapons development and research facility. Emergency officials stated there is no radiation threat following the incident.\n\nSource: <a href=\"https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&amp;at_campaign=rss\">BBC</a>"
     }
   }
 }

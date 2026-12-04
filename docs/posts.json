@@ -1,11 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T11:55:03+03:00",
+  "updated_at": "2026-12-04T21:54:51+03:00",
   "channel": {
     "name": "Daily News Digest",
     "url": "https://t.me/daily_news_digest_en"
   },
   "posts": [
+    {
+      "id": 462,
+      "date": "2026-12-04",
+      "time": "21:19",
+      "title": "Five killed in explosion at Russian nuclear centre, officials say",
+      "preview": "Five people were killed in an explosion at a Russian nuclear weapons development and research facility. Emergency officials stated there is no radiation threat following the…",
+      "tags": [
+        "#worldnews",
+        "#incidents"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest_en/462",
+      "src": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
+    },
     {
       "id": 461,
       "date": "2026-12-04",
