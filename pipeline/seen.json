@@ -1,5 +1,6 @@
 {
   "seen": {
+    "e9cc2da80a016ea3145da598bcf9041a8ba4f356": "2026-12-06",
     "7ebe1147c0c81affa7ed7b71c714edd4b41f45b9": "2026-12-05",
     "0d02a6ecc5ce4ae0317f18fc3b6513ff4e40373c": "2026-12-05",
     "eb112e5c67812b55c6cf62c8017f1e8dd040a335": "2026-12-04",
@@ -1875,6 +1876,10 @@
     "464": {
       "kind": "photo",
       "text": "🌍 <b>Lavrov thanks Qatar for mediation efforts in the Middle East</b>\n\nRussian Foreign Minister Sergei Lavrov expressed gratitude to Qatar for its mediation role in the Middle East during a meeting with Qatari officials.\n\nSource: <a href=\"https://www.vedomosti.ru/politics/news/2026/12/05/1418298-lavrov-poblagodaril-katar\">Vedomosti</a>"
+    },
+    "465": {
+      "kind": "photo",
+      "text": "🌍 <b>Pro-Palestine marchers rally in Rome against anti-Semitism law</b>\n\nMore than 1,000 demonstrators marched in Rome, waving Palestinian flags and protesting Italy&#x27;s new anti-Semitism law amid growing concerns over its impact on free speech.\n\nSource: <a href=\"https://www.aljazeera.com/news/2026/12/5/pro-palestine-marchers-rally-in-rome-amid-worries-over-anti-semitism-law?traffic_source=rss\">Al Jazeera</a>"
     }
   }
 }
