@@ -1,6 +1,7 @@
 {
   "seen": {
     "7ebe1147c0c81affa7ed7b71c714edd4b41f45b9": "2026-12-05",
+    "0d02a6ecc5ce4ae0317f18fc3b6513ff4e40373c": "2026-12-05",
     "eb112e5c67812b55c6cf62c8017f1e8dd040a335": "2026-12-04",
     "0238f1b6cb2cfab4732e2e51560464c000b95748": "2026-12-04",
     "a0acf8afa5bb575cdc47dad15a1626870e08d7dc": "2026-12-03",
@@ -1870,6 +1871,10 @@
     "463": {
       "kind": "photo",
       "text": "🌍 <b>Trump says he is not concerned by North Korea-China cooperation</b>\n\nUS President Donald Trump stated he sees no danger in cooperation between North Korea and China, saying it does not worry him. He added he has developed excellent relations with North Korean leader Kim Jong Un.\n\nSource: <a href=\"https://www.interfax.ru/world/1133515\">Interfax</a>"
+    },
+    "464": {
+      "kind": "photo",
+      "text": "🌍 <b>Lavrov thanks Qatar for mediation efforts in the Middle East</b>\n\nRussian Foreign Minister Sergei Lavrov expressed gratitude to Qatar for its mediation role in the Middle East during a meeting with Qatari officials.\n\nSource: <a href=\"https://www.vedomosti.ru/politics/news/2026/12/05/1418298-lavrov-poblagodaril-katar\">Vedomosti</a>"
     }
   }
 }
