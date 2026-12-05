@@ -1,5 +1,6 @@
 {
   "seen": {
+    "7ebe1147c0c81affa7ed7b71c714edd4b41f45b9": "2026-12-05",
     "eb112e5c67812b55c6cf62c8017f1e8dd040a335": "2026-12-04",
     "0238f1b6cb2cfab4732e2e51560464c000b95748": "2026-12-04",
     "a0acf8afa5bb575cdc47dad15a1626870e08d7dc": "2026-12-03",
@@ -1865,6 +1866,10 @@
     "462": {
       "kind": "photo",
       "text": "⚠️ <b>Five killed in explosion at Russian nuclear centre, officials say</b>\n\nFive people were killed in an explosion at a Russian nuclear weapons development and research facility. Emergency officials stated there is no radiation threat following the incident.\n\nSource: <a href=\"https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&amp;at_campaign=rss\">BBC</a>"
+    },
+    "463": {
+      "kind": "photo",
+      "text": "🌍 <b>Trump says he is not concerned by North Korea-China cooperation</b>\n\nUS President Donald Trump stated he sees no danger in cooperation between North Korea and China, saying it does not worry him. He added he has developed excellent relations with North Korean leader Kim Jong Un.\n\nSource: <a href=\"https://www.interfax.ru/world/1133515\">Interfax</a>"
     }
   }
 }
