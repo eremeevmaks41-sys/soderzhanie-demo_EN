@@ -1,11 +1,26 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T06:17:21+03:00",
+  "updated_at": "2026-12-07T18:00:31+03:00",
   "channel": {
     "name": "Daily News Digest",
     "url": "https://t.me/daily_news_digest_en"
   },
   "posts": [
+    {
+      "id": 470,
+      "date": "2026-12-07",
+      "time": "17:24",
+      "title": "Iranians fear renewed attacks despite Israel's leadership change",
+      "preview": "Residents in Tehran express anxiety over potential renewed conflict as Israel faces a transition in leadership.",
+      "tags": [
+        "#worldnews",
+        "#politics",
+        "#conflict"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest_en/470",
+      "src": "https://www.aljazeera.com/video/newsfeed/2026/12/7/iranians-fear-renewed-attacks-despite-israels-leadership-change?traffic_source=rss"
+    },
     {
       "id": 469,
       "date": "2026-12-07",
