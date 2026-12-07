@@ -1,6 +1,7 @@
 {
   "seen": {
     "9e1f87597c03868eefcc2aa0bbe542f496137120": "2026-12-07",
+    "9caee0df2d3ce1cb7687fcb38d62031393390cc7": "2026-12-07",
     "e9cc2da80a016ea3145da598bcf9041a8ba4f356": "2026-12-06",
     "31839aa6fb158f8cc54a9649024e3b5c7d6d90f4": "2026-12-06",
     "a418cf5c6f0772ad8cf3090310a0c5c6bdf46b9f": "2026-12-06",
@@ -1895,6 +1896,10 @@
     "468": {
       "kind": "photo",
       "text": "🗳️ <b>Barrow re-elected Gambian president for third term</b>\n\nAdama Barrow has won a third term as Gambia&#x27;s president, securing 39 percent of the vote against main opposition candidate Ousainou Darboe.\n\nSource: <a href=\"https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term?traffic_source=rss\">Al Jazeera</a>"
+    },
+    "469": {
+      "kind": "photo",
+      "text": "🔬 <b>Colossal Biosciences targets revival of mammoth, dodo and other extinct species</b>\n\nThe US biotech firm Colossal Biosciences, known for reviving the dire wolf, aims to bring back five extinct species including the woolly mammoth and dodo, the company told RIA Novosti.\n\nSource: <a href=\"https://www.kommersant.ru/doc/9164854\">Kommersant</a>"
     }
   }
 }
