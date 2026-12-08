@@ -1,6 +1,7 @@
 {
   "seen": {
     "36a33e202723b9c1b38c63d1a7e194d0c85e67b4": "2026-12-08",
+    "b81b95a1e37ea42e39f7cf5c248e26cb962ee997": "2026-12-08",
     "9e1f87597c03868eefcc2aa0bbe542f496137120": "2026-12-07",
     "9caee0df2d3ce1cb7687fcb38d62031393390cc7": "2026-12-07",
     "a22272bc01e2994b173398cf980abceed7a0233c": "2026-12-07",
@@ -1910,6 +1911,10 @@
     "471": {
       "kind": "photo",
       "text": "⚖️ <b>Russia&#x27;s MFA sees no grounds for dialogue with Germany</b>\n\nThe Russian Foreign Ministry says there are no real prerequisites for resuming dialogue with Berlin, as German authorities prepare for war, says Director of the Third European Department Oleg Tyapkin.\n\nSource: <a href=\"https://www.kommersant.ru/doc/9165770\">Kommersant</a>"
+    },
+    "472": {
+      "kind": "photo",
+      "text": "🤝 <b>Microsoft warns world on AI safety</b>\n\nMicrosoft President Brad Smith urges global action on AI safety, warning against waiting for a catastrophic event before implementing safeguards.\n\nSource: <a href=\"https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&amp;at_campaign=rss\">BBC</a>"
     }
   }
 }
