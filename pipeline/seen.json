@@ -1,5 +1,6 @@
 {
   "seen": {
+    "36a33e202723b9c1b38c63d1a7e194d0c85e67b4": "2026-12-08",
     "9e1f87597c03868eefcc2aa0bbe542f496137120": "2026-12-07",
     "9caee0df2d3ce1cb7687fcb38d62031393390cc7": "2026-12-07",
     "a22272bc01e2994b173398cf980abceed7a0233c": "2026-12-07",
@@ -1905,6 +1906,10 @@
     "470": {
       "kind": "photo",
       "text": "⚠️ <b>Iranians fear renewed attacks despite Israel&#x27;s leadership change</b>\n\nResidents in Tehran express anxiety over potential renewed conflict as Israel faces a transition in leadership.\n\nSource: <a href=\"https://www.aljazeera.com/video/newsfeed/2026/12/7/iranians-fear-renewed-attacks-despite-israels-leadership-change?traffic_source=rss\">Al Jazeera</a>"
+    },
+    "471": {
+      "kind": "photo",
+      "text": "⚖️ <b>Russia&#x27;s MFA sees no grounds for dialogue with Germany</b>\n\nThe Russian Foreign Ministry says there are no real prerequisites for resuming dialogue with Berlin, as German authorities prepare for war, says Director of the Third European Department Oleg Tyapkin.\n\nSource: <a href=\"https://www.kommersant.ru/doc/9165770\">Kommersant</a>"
     }
   }
 }

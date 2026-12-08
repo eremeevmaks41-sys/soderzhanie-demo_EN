@@ -1,11 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T18:00:31+03:00",
+  "updated_at": "2026-12-08T07:55:54+03:00",
   "channel": {
     "name": "Daily News Digest",
     "url": "https://t.me/daily_news_digest_en"
   },
   "posts": [
+    {
+      "id": 471,
+      "date": "2026-12-08",
+      "time": "07:55",
+      "title": "Russia's MFA sees no grounds for dialogue with Germany",
+      "preview": "The Russian Foreign Ministry says there are no real prerequisites for resuming dialogue with Berlin, as German authorities prepare for war, says Director of the Third European…",
+      "tags": [
+        "#russia",
+        "#politics"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest_en/471",
+      "src": "https://www.kommersant.ru/doc/9165770"
+    },
     {
       "id": 470,
       "date": "2026-12-07",
