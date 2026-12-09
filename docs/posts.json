@@ -1,11 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T21:04:50+03:00",
+  "updated_at": "2026-12-09T06:37:12+03:00",
   "channel": {
     "name": "Daily News Digest",
     "url": "https://t.me/daily_news_digest_en"
   },
   "posts": [
+    {
+      "id": 473,
+      "date": "2026-12-09",
+      "time": "06:21",
+      "title": "UK university bankruptcy risk more than doubles in two years",
+      "preview": "The number of English universities facing closure in the short or medium term rose from 30 to 73 over the past two years, increasing their share from 11% to 26%.",
+      "tags": [
+        "#russia",
+        "#society"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest_en/473",
+      "src": "https://www.kommersant.ru/doc/9166632"
+    },
     {
       "id": 472,
       "date": "2026-12-08",
