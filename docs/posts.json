@@ -1,11 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T06:37:12+03:00",
+  "updated_at": "2026-12-09T20:47:56+03:00",
   "channel": {
     "name": "Daily News Digest",
     "url": "https://t.me/daily_news_digest_en"
   },
   "posts": [
+    {
+      "id": 474,
+      "date": "2026-12-09",
+      "time": "18:39",
+      "title": "Eisenkot seeks coalition support ahead of confidence vote",
+      "preview": "Former military chief Gadi Eisenkot is expanding his coalition ahead of a Thursday confidence vote to replace Prime Minister Benjamin Netanyahu. The opposition leader needs a…",
+      "tags": [
+        "#worldnews",
+        "#politics"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest_en/474",
+      "src": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss"
+    },
     {
       "id": 473,
       "date": "2026-12-09",
