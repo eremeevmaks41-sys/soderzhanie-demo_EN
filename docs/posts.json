@@ -1,11 +1,26 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T10:31:28+03:00",
+  "updated_at": "2026-12-11T04:24:14+03:00",
   "channel": {
     "name": "Daily News Digest",
     "url": "https://t.me/daily_news_digest_en"
   },
   "posts": [
+    {
+      "id": 476,
+      "date": "2026-12-11",
+      "time": "04:11",
+      "title": "Saudi Crown Prince Mohammed bin Salman skips G20 summit in Miami",
+      "preview": "Saudi Crown Prince Mohammed bin Salman will not attend the G20 summit in Miami next week due to escalating Houthi attacks on the kingdom, a Saudi official told Associated Press.",
+      "tags": [
+        "#russia",
+        "#politics",
+        "#conflict"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest_en/476",
+      "src": "https://www.interfax.ru/world/1134872"
+    },
     {
       "id": 475,
       "date": "2026-12-10",
