@@ -1,6 +1,7 @@
 {
   "seen": {
     "41d407832ac719f4a7c2ccc74d3d5954b98964d7": "2026-12-11",
+    "2416c321310846d234863751d1bac6aecf744548": "2026-12-11",
     "ac5f0435f7eff270e19c03842de0e750e5a55d6a": "2026-12-10",
     "4375a25cea92a4370efc3e7cc908fcbd683337bf": "2026-12-09",
     "6b30bd731a7ab198e9501ba5f4591215e43750a5": "2026-12-09",
@@ -1935,6 +1936,10 @@
     "476": {
       "kind": "photo",
       "text": "⚖️ <b>Saudi Crown Prince Mohammed bin Salman skips G20 summit in Miami</b>\n\nSaudi Crown Prince Mohammed bin Salman will not attend the G20 summit in Miami next week due to escalating Houthi attacks on the kingdom, a Saudi official told Associated Press.\n\nSource: <a href=\"https://www.interfax.ru/world/1134872\">Interfax</a>"
+    },
+    "477": {
+      "kind": "photo",
+      "text": "⚠️ <b>Car bomb kills three senior Ukrainian military figures in Kyiv centre</b>\n\nA car bomb attack in central Kyiv killed three senior Ukrainian military figures, including Brigadier General Serhiy Sirchenko, the highest-ranking officer killed in 12 years. The strike underscores a series of deadly attacks targeting Ukraine&#x27;s military leadership.\n\nSource: <a href=\"https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&amp;at_campaign=rss\">BBC</a>"
     }
   }
 }

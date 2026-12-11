@@ -1,11 +1,26 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T04:24:14+03:00",
+  "updated_at": "2026-12-11T20:57:31+03:00",
   "channel": {
     "name": "Daily News Digest",
     "url": "https://t.me/daily_news_digest_en"
   },
   "posts": [
+    {
+      "id": 477,
+      "date": "2026-12-11",
+      "time": "17:22",
+      "title": "Car bomb kills three senior Ukrainian military figures in Kyiv centre",
+      "preview": "A car bomb attack in central Kyiv killed three senior Ukrainian military figures, including Brigadier General Serhiy Sirchenko, the highest-ranking officer killed in 12 years.…",
+      "tags": [
+        "#worldnews",
+        "#incidents",
+        "#conflict"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest_en/477",
+      "src": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
+    },
     {
       "id": 476,
       "date": "2026-12-11",
