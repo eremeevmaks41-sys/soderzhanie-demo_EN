@@ -1,5 +1,6 @@
 {
   "seen": {
+    "48207deabdd205b285d6df371d56968abc291d06": "2026-12-12",
     "41d407832ac719f4a7c2ccc74d3d5954b98964d7": "2026-12-11",
     "2416c321310846d234863751d1bac6aecf744548": "2026-12-11",
     "ac5f0435f7eff270e19c03842de0e750e5a55d6a": "2026-12-10",
@@ -1940,6 +1941,10 @@
     "477": {
       "kind": "photo",
       "text": "⚠️ <b>Car bomb kills three senior Ukrainian military figures in Kyiv centre</b>\n\nA car bomb attack in central Kyiv killed three senior Ukrainian military figures, including Brigadier General Serhiy Sirchenko, the highest-ranking officer killed in 12 years. The strike underscores a series of deadly attacks targeting Ukraine&#x27;s military leadership.\n\nSource: <a href=\"https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&amp;at_campaign=rss\">BBC</a>"
+    },
+    "478": {
+      "kind": "text",
+      "text": "🌐 <b>Russia reveals G20 summit delegation composition</b>\n\nThe Russian Ministry of Foreign Affairs has announced the list of officials attending the upcoming G20 summit, confirming participation amid ongoing diplomatic engagements.\n\nSource: <a href=\"https://tass.ru/politika/28411169\">TASS</a>"
     }
   }
 }
