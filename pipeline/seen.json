@@ -1,6 +1,7 @@
 {
   "seen": {
     "d23cc4bb89458bcff2c7bf50aedbe972c21cbbb1": "2026-12-13",
+    "3a01b36f2a423fb04b9957728b2e20fbfd914d3b": "2026-12-13",
     "48207deabdd205b285d6df371d56968abc291d06": "2026-12-12",
     "41d407832ac719f4a7c2ccc74d3d5954b98964d7": "2026-12-11",
     "2416c321310846d234863751d1bac6aecf744548": "2026-12-11",
@@ -1950,6 +1951,10 @@
     "479": {
       "kind": "photo",
       "text": "⚠️ <b>Thousands evacuated from Port-au-Prince suburb as gangs battle international forces</b>\n\nHaitian authorities evacuated thousands of residents from the Carrefour neighborhood on the outskirts of the capital Port-au-Prince on Saturday, where international security forces are fighting local armed gangs.\n\nSource: <a href=\"https://www.interfax.ru/world/1135254\">Interfax</a>"
+    },
+    "480": {
+      "kind": "photo",
+      "text": "🌍 <b>Iraqi Foreign Minister: Decision-Making Returns to Iraqi Hands</b>\n\nIraqi Foreign Minister Fuad Hussein says balancing relations with Tehran and Washington is key to regional stability, as decision-making authority shifts back to Baghdad.\n\nSource: <a href=\"https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/13/iraqi-foreign-minister-decision-making-is-coming-back-into-iraqi-hands?traffic_source=rss\">Al Jazeera</a>"
     }
   }
 }
