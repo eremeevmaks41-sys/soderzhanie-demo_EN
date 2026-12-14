@@ -1,5 +1,6 @@
 {
   "seen": {
+    "e96fa3736dbedd60fb1d530c89f7c65f5a78f5cb": "2026-12-14",
     "d23cc4bb89458bcff2c7bf50aedbe972c21cbbb1": "2026-12-13",
     "3a01b36f2a423fb04b9957728b2e20fbfd914d3b": "2026-12-13",
     "48207deabdd205b285d6df371d56968abc291d06": "2026-12-12",
@@ -1955,6 +1956,10 @@
     "480": {
       "kind": "photo",
       "text": "🌍 <b>Iraqi Foreign Minister: Decision-Making Returns to Iraqi Hands</b>\n\nIraqi Foreign Minister Fuad Hussein says balancing relations with Tehran and Washington is key to regional stability, as decision-making authority shifts back to Baghdad.\n\nSource: <a href=\"https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/13/iraqi-foreign-minister-decision-making-is-coming-back-into-iraqi-hands?traffic_source=rss\">Al Jazeera</a>"
+    },
+    "481": {
+      "kind": "photo",
+      "text": "⚠️ <b>Tourist with leg injury evacuated from glacier in Russia</b>\n\nA tourist with a leg injury was evacuated from a glacier in Russia. Emergency services rescued the visitor who sustained the injury on the ice.\n\nSource: <a href=\"https://lenta.ru/news/2026/12/14/turistku-s-travmoy-nogi-evakuirovali-s-lednika-v-rossii/\">Lenta.ru</a>"
     }
   }
 }
