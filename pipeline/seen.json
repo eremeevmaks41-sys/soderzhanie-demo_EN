@@ -1,5 +1,6 @@
 {
   "seen": {
+    "be2a31fe11821e2fd47302ba0731c561c0241abc": "2026-12-16",
     "6dea90fda514d2968201d11e3ab179e9f6c3eabb": "2026-12-15",
     "e96fa3736dbedd60fb1d530c89f7c65f5a78f5cb": "2026-12-14",
     "d23cc4bb89458bcff2c7bf50aedbe972c21cbbb1": "2026-12-13",
@@ -1965,6 +1966,10 @@
     "482": {
       "kind": "photo",
       "text": "🌍 <b>Lavrov meets US envoys at Mar-a-Lago summit</b>\n\nRussian Foreign Minister Sergei Lavrov held talks with US Vice President JD Vance, Secretary of State Marco Rubio, presidential envoy Steve Witkoff, and SpaceX CEO Elon Musk at a G20 summit gathering at Mar-a-Lago, according to Maria Zakharova.\n\nSource: <a href=\"https://www.kommersant.ru/doc/9185111\">Kommersant</a>"
+    },
+    "483": {
+      "kind": "photo",
+      "text": "⚠️ <b>Russian forces strike 105 Ukrainian drone command points in a day</b>\n\nRussian military groups Western, Eastern, Southern and North struck 105 Ukrainian drone command points in 24 hours, destroying 44 command nodes, a cell tower, two motorcycles and 42 robotic complexes, a Western group spokesman said.\n\nSource: <a href=\"https://www.interfax.ru/russia/1135901\">Interfax</a>"
     }
   }
 }
