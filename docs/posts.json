@@ -1,11 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T08:38:07+03:00",
+  "updated_at": "2026-12-17T15:49:46+03:00",
   "channel": {
     "name": "Daily News Digest",
     "url": "https://t.me/daily_news_digest_en"
   },
   "posts": [
+    {
+      "id": 487,
+      "date": "2026-12-17",
+      "time": "12:45",
+      "title": "Museveni's son calls for repeal of Uganda's anti-gay laws",
+      "preview": "Gen Muhoozi Kainerugaba, Uganda's army chief and presidential son, says Jesus told him to repeal the controversial Anti-Homosexuality Act, sparking debate over the move's…",
+      "tags": [
+        "#worldnews",
+        "#politics"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest_en/487",
+      "src": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws"
+    },
     {
       "id": 486,
       "date": "2026-12-17",
