@@ -1,11 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T15:49:46+03:00",
+  "updated_at": "2026-12-17T21:56:03+03:00",
   "channel": {
     "name": "Daily News Digest",
     "url": "https://t.me/daily_news_digest_en"
   },
   "posts": [
+    {
+      "id": 488,
+      "date": "2026-12-17",
+      "time": "14:20",
+      "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+      "preview": "The Senate impeachment court convicted Sara Duterte, 48, of unexplained wealth, ousting her from the vice-presidency and barring her from holding public office.",
+      "tags": [
+        "#worldnews",
+        "#politics"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest_en/488",
+      "src": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss"
+    },
     {
       "id": 487,
       "date": "2026-12-17",
