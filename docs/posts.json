@@ -1,11 +1,26 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T02:30:34+03:00",
+  "updated_at": "2026-12-18T08:00:50+03:00",
   "channel": {
     "name": "Daily News Digest",
     "url": "https://t.me/daily_news_digest_en"
   },
   "posts": [
+    {
+      "id": 490,
+      "date": "2026-12-18",
+      "time": "08:00",
+      "title": "TV presenter faces sexual harassment while jogging",
+      "preview": "A well-known television host reported being subjected to sexual harassment during a morning run in a Moscow park. The incident occurred as she was exercising alone, prompting a…",
+      "tags": [
+        "#russia",
+        "#incidents",
+        "#society"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest_en/490",
+      "src": "https://lenta.ru/news/2026/12/18/televeduschaya-stolknulas-s-seksualnymi-domogatelstvami-na-probezhke/"
+    },
     {
       "id": 489,
       "date": "2026-12-18",
