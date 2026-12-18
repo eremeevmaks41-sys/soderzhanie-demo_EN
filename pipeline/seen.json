@@ -2,6 +2,7 @@
   "seen": {
     "3e3f4b01eb5ac12d4e8a179f6e1e251ccf7d9167": "2026-12-18",
     "9969423d6529447d9c581e88bcfd8457cb4f0d9f": "2026-12-18",
+    "d8dcf0a7e0e2e2791c52114065cede2dc0201d19": "2026-12-18",
     "aaef0e2a3a6757d0ceb8cf6ef6aef57e5e14dea6": "2026-12-17",
     "0db4c4d540030d1908b30b283109a993bf57b321": "2026-12-17",
     "a0e6770ea85f3dee99be3b3c4be904d27a1d83b9": "2026-12-17",
@@ -2005,6 +2006,10 @@
     "490": {
       "kind": "photo",
       "text": "⚖️ <b>TV presenter faces sexual harassment while jogging</b>\n\nA well-known television host reported being subjected to sexual harassment during a morning run in a Moscow park. The incident occurred as she was exercising alone, prompting a police investigation.\n\nSource: <a href=\"https://lenta.ru/news/2026/12/18/televeduschaya-stolknulas-s-seksualnymi-domogatelstvami-na-probezhke/\">Lenta.ru</a>"
+    },
+    "491": {
+      "kind": "photo",
+      "text": "⚖️ <b>Egypt to train new police force in Gaza after deal with Trump&#x27;s Board of Peace</b>\n\nThe US-backed National Committee for the Administration of Gaza has signed an agreement with Egypt to train a new civilian police force, a step toward replacing Hamas rule in the war-ravaged territory. Recruitment opened in February and drew about 2,000 applications within hours.\n\nSource: <a href=\"https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump\">The Guardian</a>"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T08:00:50+03:00",
+  "updated_at": "2026-12-18T15:28:34+03:00",
   "channel": {
     "name": "Daily News Digest",
     "url": "https://t.me/daily_news_digest_en"
@@ -34,6 +34,21 @@
       "kind": "photo",
       "url": "https://t.me/daily_news_digest_en/489",
       "src": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "id": 491,
+      "date": "2026-12-18",
+      "time": "00:58",
+      "title": "Egypt to train new police force in Gaza after deal with Trump's Board of Peace",
+      "preview": "The US-backed National Committee for the Administration of Gaza has signed an agreement with Egypt to train a new civilian police force, a step toward replacing Hamas rule in the…",
+      "tags": [
+        "#worldnews",
+        "#politics",
+        "#conflict"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest_en/491",
+      "src": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump"
     },
     {
       "id": 488,
