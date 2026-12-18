@@ -1,5 +1,6 @@
 {
   "seen": {
+    "7a827b52287cc5d2390a312c4ac6445ea1e884eb": "2026-12-19",
     "3e3f4b01eb5ac12d4e8a179f6e1e251ccf7d9167": "2026-12-18",
     "9969423d6529447d9c581e88bcfd8457cb4f0d9f": "2026-12-18",
     "d8dcf0a7e0e2e2791c52114065cede2dc0201d19": "2026-12-18",
@@ -2015,6 +2016,10 @@
     "492": {
       "kind": "photo",
       "text": "⚠️ <b>Ukraine strikes Russian bridge to Crimea, Russia says</b>\n\nTrain services were temporarily suspended on a key bridge linking Russia and Crimea, according to Russia&#x27;s transport ministry. The extent of the damage from the strike remains unclear.\n\nSource: <a href=\"https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&amp;at_campaign=rss\">BBC</a>"
+    },
+    "493": {
+      "kind": "photo",
+      "text": "⚖️ <b>Luigi Mangione sentenced to over 35 years for killing healthcare CEO</b>\n\nLuigi Mangione was sentenced to more than 35 years in prison for the killing of UnitedHealthcare CEO Brian Thompson. The sentence followed an emotional court hearing where Thompson&#x27;s family detailed their grief and Mangione offered a detailed apology.\n\nSource: <a href=\"https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&amp;at_campaign=rss\">BBC</a>"
     }
   }
 }

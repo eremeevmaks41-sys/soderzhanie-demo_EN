@@ -1,11 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T21:45:32+03:00",
+  "updated_at": "2026-12-19T02:31:26+03:00",
   "channel": {
     "name": "Daily News Digest",
     "url": "https://t.me/daily_news_digest_en"
   },
   "posts": [
+    {
+      "id": 493,
+      "date": "2026-12-19",
+      "time": "01:41",
+      "title": "Luigi Mangione sentenced to over 35 years for killing healthcare CEO",
+      "preview": "Luigi Mangione was sentenced to more than 35 years in prison for the killing of UnitedHealthcare CEO Brian Thompson. The sentence followed an emotional court hearing where…",
+      "tags": [
+        "#worldnews",
+        "#society"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest_en/493",
+      "src": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
+    },
     {
       "id": 492,
       "date": "2026-12-18",
