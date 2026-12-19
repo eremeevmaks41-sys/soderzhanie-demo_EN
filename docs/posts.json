@@ -1,11 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T14:51:30+03:00",
+  "updated_at": "2026-12-19T19:54:47+03:00",
   "channel": {
     "name": "Daily News Digest",
     "url": "https://t.me/daily_news_digest_en"
   },
   "posts": [
+    {
+      "id": 496,
+      "date": "2026-12-19",
+      "time": "19:46",
+      "title": "Palestinian prisoners protest Israel's death penalty law outside London embassy",
+      "preview": "Palestinian prisoners staged a protest outside Israel's embassy in London against the amended death penalty law, demonstrating against the legislative change.",
+      "tags": [
+        "#worldnews",
+        "#politics"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest_en/496",
+      "src": "https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss"
+    },
     {
       "id": 495,
       "date": "2026-12-19",
