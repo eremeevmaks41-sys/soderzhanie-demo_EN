@@ -4,6 +4,7 @@
     "78d48be2614668d7e29598cfb646ffd6fda18663": "2026-12-19",
     "5d6e7ebb01d283c68115bc3447754bb58a6362d0": "2026-12-19",
     "600a9306dbeb6494fb30d1307020fd83fd8fe8ac": "2026-12-19",
+    "41c282184acf07abd6288e04b5cd90d0446be8bc": "2026-12-19",
     "3e3f4b01eb5ac12d4e8a179f6e1e251ccf7d9167": "2026-12-18",
     "9969423d6529447d9c581e88bcfd8457cb4f0d9f": "2026-12-18",
     "d8dcf0a7e0e2e2791c52114065cede2dc0201d19": "2026-12-18",
@@ -2035,6 +2036,10 @@
     "496": {
       "kind": "photo",
       "text": "⚖️ <b>Palestinian prisoners protest Israel&#x27;s death penalty law outside London embassy</b>\n\nPalestinian prisoners staged a protest outside Israel&#x27;s embassy in London against the amended death penalty law, demonstrating against the legislative change.\n\nSource: <a href=\"https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss\">Al Jazeera</a>"
+    },
+    "497": {
+      "kind": "photo",
+      "text": "📱 <b>Spain&#x27;s rail operator Renfe hit by cyberattack compromising personal data</b>\n\nSpain&#x27;s state-owned rail operator Renfe confirmed a cyberattack on its website, compromising customer personal data. The company has asked users to take precautions but has not disclosed the number of affected customers.\n\nSource: <a href=\"https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss\">Al Jazeera</a>"
     }
   }
 }
