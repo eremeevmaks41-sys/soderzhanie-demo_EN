@@ -1,5 +1,6 @@
 {
   "seen": {
+    "e7251fdefed6fa26a1b966ab9b12fbdb269089a8": "2026-12-20",
     "7a827b52287cc5d2390a312c4ac6445ea1e884eb": "2026-12-19",
     "78d48be2614668d7e29598cfb646ffd6fda18663": "2026-12-19",
     "5d6e7ebb01d283c68115bc3447754bb58a6362d0": "2026-12-19",
@@ -2045,6 +2046,10 @@
     "498": {
       "kind": "photo",
       "text": "⚠️ <b>Romania accuses Russia of attacking three cargo ships in NATO waters</b>\n\nRomania has accused Russia of attacking three cargo ships in its territorial waters, a NATO member state. The incident adds to growing European concern over Russian actions against countries supporting Ukraine.\n\nSource: <a href=\"https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&amp;at_campaign=rss\">BBC</a>"
+    },
+    "499": {
+      "kind": "photo",
+      "text": "⚠️ <b>Two people injured in drone attack in Anapa</b>\n\nTwo people were injured in a drone attack in the Black Sea resort city of Anapa. Details on the extent of injuries are being clarified.\n\nSource: <a href=\"https://ria.ru/20261220/anapa-2139833657.html\">RIA Novosti</a>"
     }
   }
 }
