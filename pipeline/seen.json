@@ -1,5 +1,6 @@
 {
   "seen": {
+    "3bd5e5372cec67386eb967f77862cf0a35b36db4": "2026-12-22",
     "381bd3c5de08ce0fd648e77951a04ba21c31fc04": "2026-12-21",
     "6a6d272de1f32e5d355937b4141bf0e7edbb71c5": "2026-12-21",
     "e7251fdefed6fa26a1b966ab9b12fbdb269089a8": "2026-12-20",
@@ -2075,6 +2076,10 @@
     "504": {
       "kind": "photo",
       "text": "💰 <b>Bank of Russia sets dollar rate at 83.21 rubles</b>\n\nThe Central Bank of Russia fixed the official exchange rate of the US dollar at 83.21 rubles. The rate was set at the regular daily auction.\n\nSource: <a href=\"https://www.vedomosti.ru/finance/news/2026/12/21/1422675-kurs-dollara\">Vedomosti</a>"
+    },
+    "505": {
+      "kind": "photo",
+      "text": "⚠️ <b>Migrant boat reaches San Diego beach</b>\n\nA boat carrying over a dozen migrants reached a San Diego beach, with people seen running ashore. Authorities responded to the arrival.\n\nSource: <a href=\"https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach?traffic_source=rss\">Al Jazeera</a>"
     }
   }
 }
