@@ -1,6 +1,7 @@
 {
   "seen": {
     "381bd3c5de08ce0fd648e77951a04ba21c31fc04": "2026-12-21",
+    "6a6d272de1f32e5d355937b4141bf0e7edbb71c5": "2026-12-21",
     "e7251fdefed6fa26a1b966ab9b12fbdb269089a8": "2026-12-20",
     "93f0e479f0809fba961214c3f48471c2c54b832a": "2026-12-20",
     "da65426e0e9261ddd2c7837522a9c03a28df3901": "2026-12-20",
@@ -2070,6 +2071,10 @@
     "503": {
       "kind": "photo",
       "text": "🏛️ <b>Pugacheva and Galkin&#x27;s home in Israel sold</b>\n\nThe property of the popular Russian entertainers, located in Israel, has been sold, according to reports.\n\nSource: <a href=\"https://lenta.ru/news/2026/12/21/dom-pugachevoy-i-galkina-v-izraile-prodali/\">Lenta.ru</a>"
+    },
+    "504": {
+      "kind": "photo",
+      "text": "💰 <b>Bank of Russia sets dollar rate at 83.21 rubles</b>\n\nThe Central Bank of Russia fixed the official exchange rate of the US dollar at 83.21 rubles. The rate was set at the regular daily auction.\n\nSource: <a href=\"https://www.vedomosti.ru/finance/news/2026/12/21/1422675-kurs-dollara\">Vedomosti</a>"
     }
   }
 }
