@@ -1,6 +1,7 @@
 {
   "seen": {
     "3bd5e5372cec67386eb967f77862cf0a35b36db4": "2026-12-22",
+    "cff5eb8edda2e14cfb784d6463509c549651bf8e": "2026-12-22",
     "381bd3c5de08ce0fd648e77951a04ba21c31fc04": "2026-12-21",
     "6a6d272de1f32e5d355937b4141bf0e7edbb71c5": "2026-12-21",
     "e7251fdefed6fa26a1b966ab9b12fbdb269089a8": "2026-12-20",
@@ -2080,6 +2081,10 @@
     "505": {
       "kind": "photo",
       "text": "⚠️ <b>Migrant boat reaches San Diego beach</b>\n\nA boat carrying over a dozen migrants reached a San Diego beach, with people seen running ashore. Authorities responded to the arrival.\n\nSource: <a href=\"https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach?traffic_source=rss\">Al Jazeera</a>"
+    },
+    "506": {
+      "kind": "photo",
+      "text": "⚠️ <b>Serbian factory explosion linked to Ukraine conflict</b>\n\nA senior Serbian official has attributed a factory blast to the ongoing conflict in Ukraine, citing the incident as part of broader regional tensions.\n\nSource: <a href=\"https://lenta.ru/news/2026/12/22/merts-svyazal-vzryv-na-zavode-v-serbii-s-konfliktom-na-ukraine/\">Lenta.ru</a>"
     }
   }
 }
