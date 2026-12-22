@@ -1,11 +1,26 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T09:31:29+03:00",
+  "updated_at": "2026-12-22T18:45:41+03:00",
   "channel": {
     "name": "Daily News Digest",
     "url": "https://t.me/daily_news_digest_en"
   },
   "posts": [
+    {
+      "id": 507,
+      "date": "2026-12-22",
+      "time": "18:06",
+      "title": "US approves $12bn ballistic warning system sale to Saudi Arabia",
+      "preview": "The United States has approved a $12 billion deal to sell a ballistic missile warning system to Saudi Arabia, amid ongoing attacks by Yemen-based Houthis that have raised…",
+      "tags": [
+        "#worldnews",
+        "#conflict",
+        "#politics"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest_en/507",
+      "src": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss"
+    },
     {
       "id": 506,
       "date": "2026-12-22",
