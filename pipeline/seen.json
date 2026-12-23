@@ -2,6 +2,7 @@
   "seen": {
     "b389d33f30134ff2a388a15adca0f9c58a1a7fb7": "2026-12-23",
     "39f5dc0636170f81a659fd73d81cde5531cecd82": "2026-12-23",
+    "e87818cf5752a9b3b36e9ff14fa99c2795d1274a": "2026-12-23",
     "3bd5e5372cec67386eb967f77862cf0a35b36db4": "2026-12-22",
     "cff5eb8edda2e14cfb784d6463509c549651bf8e": "2026-12-22",
     "779b447f7999740aa05e80c6a1402edc44e3cf72": "2026-12-22",
@@ -1701,6 +1702,10 @@
     "510": {
       "kind": "photo",
       "text": "⚖️ <b>FAS finds violation in Sberbank advertising in Moscow metro</b>\n\nThe Federal Antimonopoly Service has identified a violation in Sberbank&#x27;s advertising displayed in the Moscow metro, the agency reported.\n\nSource: <a href=\"https://ria.ru/20261223/fas-2140602490.html\">RIA Novosti</a>"
+    },
+    "511": {
+      "kind": "photo",
+      "text": "⚠️ <b>Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches</b>\n\nAt least 14 people were killed in Russian strikes across Ukraine, including a mother and her two daughters in Zaporizhzhia. Sustained attacks on Kyiv cut power to thousands as a Christmas ceasefire approached.\n\n• Mother and two daughters among the dead in Zaporizhzhia\n• Sustained attacks on Kyiv cut power to thousands\n\nSource: <a href=\"https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&amp;at_campaign=rss\">BBC</a>"
     }
   }
 }
