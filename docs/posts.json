@@ -1,11 +1,26 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T20:10:56+03:00",
+  "updated_at": "2026-12-24T01:47:41+03:00",
   "channel": {
     "name": "Daily News Digest",
     "url": "https://t.me/daily_news_digest_en"
   },
   "posts": [
+    {
+      "id": 512,
+      "date": "2026-12-24",
+      "time": "01:32",
+      "title": "Chile shuts down major copper mine amid environmental contamination crisis",
+      "preview": "Anglo American executives face legal scrutiny over the country's 'greatest environmental tragedy' as Chile orders the closure of a major copper mine due to severe contamination.",
+      "tags": [
+        "#worldnews",
+        "#incidents",
+        "#economy"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest_en/512",
+      "src": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss"
+    },
     {
       "id": 511,
       "date": "2026-12-23",
