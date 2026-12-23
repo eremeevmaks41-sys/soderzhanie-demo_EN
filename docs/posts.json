@@ -1,11 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T05:06:15+03:00",
+  "updated_at": "2026-12-23T11:41:42+03:00",
   "channel": {
     "name": "Daily News Digest",
     "url": "https://t.me/daily_news_digest_en"
   },
   "posts": [
+    {
+      "id": 510,
+      "date": "2026-12-23",
+      "time": "11:39",
+      "title": "FAS finds violation in Sberbank advertising in Moscow metro",
+      "preview": "The Federal Antimonopoly Service has identified a violation in Sberbank's advertising displayed in the Moscow metro, the agency reported.",
+      "tags": [
+        "#russia",
+        "#society"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest_en/510",
+      "src": "https://ria.ru/20261223/fas-2140602490.html"
+    },
     {
       "id": 509,
       "date": "2026-12-23",
