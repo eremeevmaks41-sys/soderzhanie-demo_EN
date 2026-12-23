@@ -1,5 +1,6 @@
 {
   "seen": {
+    "b389d33f30134ff2a388a15adca0f9c58a1a7fb7": "2026-12-23",
     "3bd5e5372cec67386eb967f77862cf0a35b36db4": "2026-12-22",
     "cff5eb8edda2e14cfb784d6463509c549651bf8e": "2026-12-22",
     "779b447f7999740aa05e80c6a1402edc44e3cf72": "2026-12-22",
@@ -2095,6 +2096,10 @@
     "508": {
       "kind": "photo",
       "text": "🌍 <b>Israel&#x27;s new PM Gadi Eisenkot arrives in Florida to meet Donald Trump</b>\n\nGadi Eisenkot, Israel&#x27;s new prime minister, touched down in Florida on Sunday to meet former US President Donald Trump at his Mar-a-Lago residence. The visit underscores the tight diplomatic ties between Jerusalem and Washington ahead of upcoming regional talks.\n\nSource: <a href=\"https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-lands-in-florida-as-netanyahu-takes-to-fox-news?traffic_source=rss\">Al Jazeera</a>"
+    },
+    "509": {
+      "kind": "photo",
+      "text": "🏛️ <b>Trump sees no need for military operation on Cuba in near term</b>\n\nU.S. President Donald Trump said there is no current situation requiring military action against Cuba, according to a Politico interview. He stated on Tuesday that the conditions for such operations do not exist at this time.\n\nSource: <a href=\"https://www.interfax.ru/world/1138335\">Interfax</a>"
     }
   }
 }
