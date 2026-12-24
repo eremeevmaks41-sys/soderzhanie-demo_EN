@@ -2,6 +2,7 @@
   "seen": {
     "9d85621e107b33e767ded3208287618a3f81d9b0": "2026-12-24",
     "28efaf22a4a0ba00c16d3b801dfe27f2fc31203a": "2026-12-24",
+    "e4f88009064fddf080fa4f2e6f108b09ef2c8827": "2026-12-24",
     "b389d33f30134ff2a388a15adca0f9c58a1a7fb7": "2026-12-23",
     "39f5dc0636170f81a659fd73d81cde5531cecd82": "2026-12-23",
     "e87818cf5752a9b3b36e9ff14fa99c2795d1274a": "2026-12-23",
@@ -1716,6 +1717,10 @@
     "513": {
       "kind": "photo",
       "text": "⚠️ <b>Regional authorities in Russia report possible relocation of settlements due to Ukrainian strikes</b>\n\nAuthorities in a Russian region have warned that settlements may need to be evacuated following reported Ukrainian attacks. Details on the specific locations and scale of the potential relocation are currently emerging.\n\nSource: <a href=\"https://lenta.ru/news/2026/12/24/vlasti-regiona-rossii-zayavili-o-vozmozhnom-otselenii-naselennyh-punktov-iz-za-vsu/\">Lenta.ru</a>"
+    },
+    "514": {
+      "kind": "photo",
+      "text": "📱 <b>Dutch court bans Meta smart glasses sales</b>\n\nA Dutch court has prohibited the sale of Meta&#x27;s smart glasses, ruling that the devices infringe on privacy and data protection laws.\n\nSource: <a href=\"https://www.vedomosti.ru/technology/news/2026/12/24/1423695-sud-v-niderlandah-zapretil\">Vedomosti</a>"
     }
   }
 }
