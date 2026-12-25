@@ -4,6 +4,7 @@
     "28efaf22a4a0ba00c16d3b801dfe27f2fc31203a": "2026-12-24",
     "e4f88009064fddf080fa4f2e6f108b09ef2c8827": "2026-12-24",
     "39686cd8fef9df77c84d32fa956235cf8c4913b3": "2026-12-24",
+    "57c4ec1b620629569f19e8616a542282c0222aec": "2026-12-24",
     "b389d33f30134ff2a388a15adca0f9c58a1a7fb7": "2026-12-23",
     "39f5dc0636170f81a659fd73d81cde5531cecd82": "2026-12-23",
     "e87818cf5752a9b3b36e9ff14fa99c2795d1274a": "2026-12-23",
@@ -1726,6 +1727,10 @@
     "515": {
       "kind": "photo",
       "text": "⚠️ <b>Criminal case opened after school wall collapse in Tula region</b>\n\nThe Investigative Committee of Russia has launched a criminal investigation into the collapse of ceilings and part of a wall from the fourth to the first floor at School No. 18 in Novomoskovsk. The incident occurred in the Tula region.\n\nSource: <a href=\"https://www.interfax.ru/russia/1138802\">Interfax</a>"
+    },
+    "516": {
+      "kind": "photo",
+      "text": "⚖️ <b>Zelensky and Putin report largely calm truce</b>\n\nUkrainian and Russian leaders have largely reported that a truce is holding, with Kyiv&#x27;s allies urging an extension. Both sides describe the situation as calm, though minor violations were noted.\n\nSource: <a href=\"https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&amp;at_campaign=rss\">BBC</a>"
     }
   }
 }
