@@ -1,11 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T16:32:16+03:00",
+  "updated_at": "2026-12-25T22:42:20+03:00",
   "channel": {
     "name": "Daily News Digest",
     "url": "https://t.me/daily_news_digest_en"
   },
   "posts": [
+    {
+      "id": 519,
+      "date": "2026-12-25",
+      "time": "21:48",
+      "title": "Rosneft shareholders approve interim dividends of 9.44 rubles per share",
+      "preview": "Rosneft shareholders approved interim dividends of 9.44 rubles per share at an extraordinary general meeting on 23 December, the company announced. The payout relates to the…",
+      "tags": [
+        "#russia",
+        "#economy"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest_en/519",
+      "src": "https://www.interfax.ru/business/1139008"
+    },
     {
       "id": 518,
       "date": "2026-12-25",

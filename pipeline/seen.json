@@ -2,6 +2,7 @@
   "seen": {
     "d404ddd2a09c0ed67e5cd554c72733eca6c0d50a": "2026-12-25",
     "a367fc50f8523ca981be2a35e91b07f14b1e21b9": "2026-12-25",
+    "b85f90f739c66b38e0b2a64f53dd382d07ea9e03": "2026-12-25",
     "9d85621e107b33e767ded3208287618a3f81d9b0": "2026-12-24",
     "28efaf22a4a0ba00c16d3b801dfe27f2fc31203a": "2026-12-24",
     "e4f88009064fddf080fa4f2e6f108b09ef2c8827": "2026-12-24",
@@ -1741,6 +1742,10 @@
     "518": {
       "kind": "photo",
       "text": "⚠️ <b>Storms and floods disrupt Christmas travel across US</b>\n\nWinter storms with heavy rain, snow and strong winds have caused widespread flight cancellations and road flooding, threatening holiday celebrations across the United States.\n\n• Heavy rain and snowfall have led to significant travel delays\n• Roads have been flooded in affected areas\n• Flight disruptions reported as winds pick up\n\nSource: <a href=\"https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss\">Al Jazeera</a>"
+    },
+    "519": {
+      "kind": "photo",
+      "text": "💰 <b>Rosneft shareholders approve interim dividends of 9.44 rubles per share</b>\n\nRosneft shareholders approved interim dividends of 9.44 rubles per share at an extraordinary general meeting on 23 December, the company announced. The payout relates to the first nine months of 2026.\n\nSource: <a href=\"https://www.interfax.ru/business/1139008\">Interfax</a>"
     }
   }
 }
