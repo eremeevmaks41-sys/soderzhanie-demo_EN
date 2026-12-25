@@ -1,11 +1,26 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T22:42:20+03:00",
+  "updated_at": "2026-12-26T02:51:19+03:00",
   "channel": {
     "name": "Daily News Digest",
     "url": "https://t.me/daily_news_digest_en"
   },
   "posts": [
+    {
+      "id": 520,
+      "date": "2026-12-26",
+      "time": "02:21",
+      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "preview": "Kyiv Mayor Vitali Klitschko reported explosions in the city, urging residents to seek shelter. The strike follows the expiration of a temporary Christmas ceasefire.",
+      "tags": [
+        "#worldnews",
+        "#incidents",
+        "#conflict"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest_en/520",
+      "src": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+    },
     {
       "id": 519,
       "date": "2026-12-25",

@@ -1,5 +1,6 @@
 {
   "seen": {
+    "2a7d114520a65bc53b8fefcdbf59394db62efb0e": "2026-12-26",
     "d404ddd2a09c0ed67e5cd554c72733eca6c0d50a": "2026-12-25",
     "a367fc50f8523ca981be2a35e91b07f14b1e21b9": "2026-12-25",
     "b85f90f739c66b38e0b2a64f53dd382d07ea9e03": "2026-12-25",
@@ -1746,6 +1747,10 @@
     "519": {
       "kind": "photo",
       "text": "💰 <b>Rosneft shareholders approve interim dividends of 9.44 rubles per share</b>\n\nRosneft shareholders approved interim dividends of 9.44 rubles per share at an extraordinary general meeting on 23 December, the company announced. The payout relates to the first nine months of 2026.\n\nSource: <a href=\"https://www.interfax.ru/business/1139008\">Interfax</a>"
+    },
+    "520": {
+      "kind": "photo",
+      "text": "⚠️ <b>Russia launches missile attack on Kyiv after Christmas ceasefire expires</b>\n\nKyiv Mayor Vitali Klitschko reported explosions in the city, urging residents to seek shelter. The strike follows the expiration of a temporary Christmas ceasefire.\n\nSource: <a href=\"https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&amp;at_campaign=rss\">BBC</a>"
     }
   }
 }
