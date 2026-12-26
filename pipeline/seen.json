@@ -1,5 +1,6 @@
 {
   "seen": {
+    "8c16c8fea0e2b87eb40f960e7dea1672b69abcf5": "2026-12-27",
     "2a7d114520a65bc53b8fefcdbf59394db62efb0e": "2026-12-26",
     "5265a3dcc6038952e0f892add38aa0e5276bdf0e": "2026-12-26",
     "dbf991f6e4b9941f5a1b6c3296f9cceb1f904f44": "2026-12-26",
@@ -1766,6 +1767,10 @@
     "523": {
       "kind": "photo",
       "text": "⚠️ <b>Finland accuses Russia of airspace violation after missile incident</b>\n\nFinland&#x27;s defence minister said the suspected territorial breach was taken seriously, with an investigation launched days after a suspected missile was shot down.\n\nSource: <a href=\"https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&amp;at_campaign=rss\">BBC</a>"
+    },
+    "524": {
+      "kind": "photo",
+      "text": "⚠️ <b>Hezbollah commander targeted in Israeli air strike</b>\n\nIsrael says it has targeted a top Hezbollah military commander in a significant air strike, marking the most intense attack on the group since Gadi Eisenkot became prime minister earlier this month.\n\nSource: <a href=\"https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&amp;at_campaign=rss\">BBC</a>"
     }
   }
 }
