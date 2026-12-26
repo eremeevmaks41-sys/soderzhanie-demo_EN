@@ -2,6 +2,7 @@
   "seen": {
     "2a7d114520a65bc53b8fefcdbf59394db62efb0e": "2026-12-26",
     "5265a3dcc6038952e0f892add38aa0e5276bdf0e": "2026-12-26",
+    "dbf991f6e4b9941f5a1b6c3296f9cceb1f904f44": "2026-12-26",
     "d404ddd2a09c0ed67e5cd554c72733eca6c0d50a": "2026-12-25",
     "a367fc50f8523ca981be2a35e91b07f14b1e21b9": "2026-12-25",
     "b85f90f739c66b38e0b2a64f53dd382d07ea9e03": "2026-12-25",
@@ -1756,6 +1757,10 @@
     "521": {
       "kind": "photo",
       "text": "⚠️ <b>Russian military reports use of Ukrainian Hornet drones</b>\n\nA Russian military source has stated that Ukrainian forces are employing domestically developed Hornet drones in combat operations.\n\nSource: <a href=\"https://lenta.ru/news/2026/12/26/rossiyskiy-voennyy-rasskazal-ob-ispolzovanii-vsu-dronov-hornet/\">Lenta.ru</a>"
+    },
+    "522": {
+      "kind": "photo",
+      "text": "⚠️ <b>Economic hardship bites as Nigeria&#x27;s president seeks re-election</b>\n\nVoters in Africa&#x27;s third largest economy face soaring living costs, deteriorating security and power cuts under President Bola Tinubu&#x27;s administration. Police Sergeant Sunday was stranded at a border checkpoint three days before Christmas, unable to afford fuel and awaiting unpaid salaries.\n\n• Sgt Sunday sought a free ride from a security checkpoint to charge torches used for duty\n• He reported that salaries had not been paid despite Christmas approaching on 22 December\n\nSource: <a href=\"https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu\">The Guardian</a>"
     }
   }
 }
