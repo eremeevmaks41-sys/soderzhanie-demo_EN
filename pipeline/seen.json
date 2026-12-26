@@ -1,6 +1,7 @@
 {
   "seen": {
     "2a7d114520a65bc53b8fefcdbf59394db62efb0e": "2026-12-26",
+    "5265a3dcc6038952e0f892add38aa0e5276bdf0e": "2026-12-26",
     "d404ddd2a09c0ed67e5cd554c72733eca6c0d50a": "2026-12-25",
     "a367fc50f8523ca981be2a35e91b07f14b1e21b9": "2026-12-25",
     "b85f90f739c66b38e0b2a64f53dd382d07ea9e03": "2026-12-25",
@@ -1751,6 +1752,10 @@
     "520": {
       "kind": "photo",
       "text": "⚠️ <b>Russia launches missile attack on Kyiv after Christmas ceasefire expires</b>\n\nKyiv Mayor Vitali Klitschko reported explosions in the city, urging residents to seek shelter. The strike follows the expiration of a temporary Christmas ceasefire.\n\nSource: <a href=\"https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&amp;at_campaign=rss\">BBC</a>"
+    },
+    "521": {
+      "kind": "photo",
+      "text": "⚠️ <b>Russian military reports use of Ukrainian Hornet drones</b>\n\nA Russian military source has stated that Ukrainian forces are employing domestically developed Hornet drones in combat operations.\n\nSource: <a href=\"https://lenta.ru/news/2026/12/26/rossiyskiy-voennyy-rasskazal-ob-ispolzovanii-vsu-dronov-hornet/\">Lenta.ru</a>"
     }
   }
 }

@@ -1,11 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T02:51:19+03:00",
+  "updated_at": "2026-12-26T08:37:58+03:00",
   "channel": {
     "name": "Daily News Digest",
     "url": "https://t.me/daily_news_digest_en"
   },
   "posts": [
+    {
+      "id": 521,
+      "date": "2026-12-26",
+      "time": "08:34",
+      "title": "Russian military reports use of Ukrainian Hornet drones",
+      "preview": "A Russian military source has stated that Ukrainian forces are employing domestically developed Hornet drones in combat operations.",
+      "tags": [
+        "#russia",
+        "#conflict"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest_en/521",
+      "src": "https://lenta.ru/news/2026/12/26/rossiyskiy-voennyy-rasskazal-ob-ispolzovanii-vsu-dronov-hornet/"
+    },
     {
       "id": 520,
       "date": "2026-12-26",
