@@ -6,6 +6,7 @@
     "5265a3dcc6038952e0f892add38aa0e5276bdf0e": "2026-12-26",
     "dbf991f6e4b9941f5a1b6c3296f9cceb1f904f44": "2026-12-26",
     "54d72fd9ea83c2b9cfc1578540d2712a71964498": "2026-12-26",
+    "ec64b96615ce0da898ced3ab2380cc2356b4ff30": "2026-12-26",
     "d404ddd2a09c0ed67e5cd554c72733eca6c0d50a": "2026-12-25",
     "a367fc50f8523ca981be2a35e91b07f14b1e21b9": "2026-12-25",
     "b85f90f739c66b38e0b2a64f53dd382d07ea9e03": "2026-12-25",
@@ -1776,6 +1777,10 @@
     "525": {
       "kind": "photo",
       "text": "⚠️ <b>Details emerge of rescue of wounded Russian soldier near Zaporizhzhia</b>\n\nRussian medics evacuated a wounded serviceman from a frontline position near Zaporizhzhia under fire, delivering him to a field hospital. The operation involved extraction from a combat zone and immediate medical treatment.\n\nSource: <a href=\"https://lenta.ru/news/2026/12/27/raskryty-podrobnosti-spaseniya-ranennogo-rossiyskogo-boytsa-v-zone-svo/\">Lenta.ru</a>"
+    },
+    "526": {
+      "kind": "photo",
+      "text": "⚠️ <b>Boko Haram kills 56 Chadian soldiers in Lake Chad clash</b>\n\nA Boko Haram attack on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the army said Friday. The heavy toll comes amid a resurgence of jihadist violence across the basin shared by Nigeria, Cameroon and Niger.\n\n• Army reported killing over 200 jihadist fighters in the same clash\n• Attack occurred in the marshy Lake Chad basin bordering four nations\n\nSource: <a href=\"https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military\">The Guardian</a>"
     }
   }
 }
