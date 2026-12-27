@@ -2,6 +2,7 @@
   "seen": {
     "8c16c8fea0e2b87eb40f960e7dea1672b69abcf5": "2026-12-27",
     "456d263298068b441fcb669875e74d65111213ac": "2026-12-27",
+    "8bc9bc9d9bb06ba2d8a6285fca624e35db62f95a": "2026-12-27",
     "2a7d114520a65bc53b8fefcdbf59394db62efb0e": "2026-12-26",
     "5265a3dcc6038952e0f892add38aa0e5276bdf0e": "2026-12-26",
     "dbf991f6e4b9941f5a1b6c3296f9cceb1f904f44": "2026-12-26",
@@ -1781,6 +1782,10 @@
     "526": {
       "kind": "photo",
       "text": "⚠️ <b>Boko Haram kills 56 Chadian soldiers in Lake Chad clash</b>\n\nA Boko Haram attack on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the army said Friday. The heavy toll comes amid a resurgence of jihadist violence across the basin shared by Nigeria, Cameroon and Niger.\n\n• Army reported killing over 200 jihadist fighters in the same clash\n• Attack occurred in the marshy Lake Chad basin bordering four nations\n\nSource: <a href=\"https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military\">The Guardian</a>"
+    },
+    "527": {
+      "kind": "photo",
+      "text": "⚠️ <b>US ambassador calls Cuba&#x27;s regime &#x27;shaky&#x27; amid military speculation</b>\n\nUN Ambassador Mike Waltz described the Cuban government as unstable, as US speculation about potential military action against the Caribbean island intensifies.\n\nSource: <a href=\"https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&amp;at_campaign=rss\">BBC</a>"
     }
   }
 }
