@@ -1,11 +1,26 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T02:31:57+03:00",
+  "updated_at": "2026-12-27T08:28:39+03:00",
   "channel": {
     "name": "Daily News Digest",
     "url": "https://t.me/daily_news_digest_en"
   },
   "posts": [
+    {
+      "id": 525,
+      "date": "2026-12-27",
+      "time": "08:18",
+      "title": "Details emerge of rescue of wounded Russian soldier near Zaporizhzhia",
+      "preview": "Russian medics evacuated a wounded serviceman from a frontline position near Zaporizhzhia under fire, delivering him to a field hospital. The operation involved extraction from a…",
+      "tags": [
+        "#russia",
+        "#incidents",
+        "#conflict"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest_en/525",
+      "src": "https://lenta.ru/news/2026/12/27/raskryty-podrobnosti-spaseniya-ranennogo-rossiyskogo-boytsa-v-zone-svo/"
+    },
     {
       "id": 524,
       "date": "2026-12-27",
