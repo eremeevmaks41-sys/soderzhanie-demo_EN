@@ -1,5 +1,6 @@
 {
   "seen": {
+    "50f4e10067a62b29b1612b8cc686056052f4710b": "2026-12-28",
     "8c16c8fea0e2b87eb40f960e7dea1672b69abcf5": "2026-12-27",
     "456d263298068b441fcb669875e74d65111213ac": "2026-12-27",
     "8bc9bc9d9bb06ba2d8a6285fca624e35db62f95a": "2026-12-27",
@@ -1786,6 +1787,10 @@
     "527": {
       "kind": "photo",
       "text": "⚠️ <b>US ambassador calls Cuba&#x27;s regime &#x27;shaky&#x27; amid military speculation</b>\n\nUN Ambassador Mike Waltz described the Cuban government as unstable, as US speculation about potential military action against the Caribbean island intensifies.\n\nSource: <a href=\"https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&amp;at_campaign=rss\">BBC</a>"
+    },
+    "528": {
+      "kind": "photo",
+      "text": "🗳️ <b>Serbia&#x27;s student-led movement claims victory in presidential election</b>\n\nRadomir Saičić, backed by student protesters, secured 83.7% of the vote in the presidential election according to preliminary data from pollster CRTA.\n\nSource: <a href=\"https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&amp;at_campaign=rss\">BBC</a>"
     }
   }
 }
