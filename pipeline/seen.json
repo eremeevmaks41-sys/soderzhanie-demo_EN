@@ -2,6 +2,7 @@
   "seen": {
     "50f4e10067a62b29b1612b8cc686056052f4710b": "2026-12-28",
     "4148b27f41055591ae5ea3fc77ffb019adfdf454": "2026-12-28",
+    "fa04811861572926d62fa66e4712b4d356472753": "2026-12-28",
     "8c16c8fea0e2b87eb40f960e7dea1672b69abcf5": "2026-12-27",
     "456d263298068b441fcb669875e74d65111213ac": "2026-12-27",
     "8bc9bc9d9bb06ba2d8a6285fca624e35db62f95a": "2026-12-27",
@@ -1796,6 +1797,10 @@
     "529": {
       "kind": "photo",
       "text": "⚠️ <b>Trump warns Congress of nuclear war threat</b>\n\nFormer US President Donald Trump warned US lawmakers that the world faces a third world war, citing escalating global tensions.\n\nSource: <a href=\"https://lenta.ru/news/2026/12/28/tramp-predupredil-kongress-ob-ugroze-tretiey-mirovoy-voyny/\">Lenta.ru</a>"
+    },
+    "530": {
+      "kind": "photo",
+      "text": "🌍 <b>From Roosevelt to Trump, what’s behind the US’ anti-Cuba policy?</b>\n\nThe United States has maintained a longstanding anti-Cuba policy and sought control over the island, spanning from the Roosevelt era to the Trump administration.\n\nSource: <a href=\"https://www.aljazeera.com/news/2026/12/28/from-roosevelt-to-trump-whats-behind-the-us-anti-cuba-policy?traffic_source=rss\">Al Jazeera</a>"
     }
   }
 }
