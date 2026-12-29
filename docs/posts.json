@@ -1,11 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29T04:44:31+03:00",
+  "updated_at": "2026-12-29T12:23:04+03:00",
   "channel": {
     "name": "Daily News Digest",
     "url": "https://t.me/daily_news_digest_en"
   },
   "posts": [
+    {
+      "id": 532,
+      "date": "2026-12-29",
+      "time": "12:20",
+      "title": "Press Secretary: Trump did not inform Putin of strike plans on Cuba",
+      "preview": "Kremlin spokesman Dmitry Peskov stated that former US President Donald Trump did not notify Russian President Vladimir Putin about plans for strikes against Cuba.",
+      "tags": [
+        "#russia",
+        "#politics"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest_en/532",
+      "src": "https://tass.ru/politika/28463693"
+    },
     {
       "id": 531,
       "date": "2026-12-29",

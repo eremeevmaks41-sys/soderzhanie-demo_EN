@@ -1,6 +1,7 @@
 {
   "seen": {
     "fc53c1b27a9b32f3e068127ca169913299edc514": "2026-12-29",
+    "d1204f23cadae6288f476ff5b8d762e0d5fc6ce8": "2026-12-29",
     "50f4e10067a62b29b1612b8cc686056052f4710b": "2026-12-28",
     "4148b27f41055591ae5ea3fc77ffb019adfdf454": "2026-12-28",
     "fa04811861572926d62fa66e4712b4d356472753": "2026-12-28",
@@ -1806,6 +1807,10 @@
     "531": {
       "kind": "photo",
       "text": "✈️ <b>21 flights delayed at Novosibirsk airport</b>\n\nMore than two dozen flights are arriving late at Novosibirsk Tolmachevo airport on Tuesday, according to online flight board data.\n\nSource: <a href=\"https://www.interfax.ru/russia/1139500\">Interfax</a>"
+    },
+    "532": {
+      "kind": "photo",
+      "text": "⚖️ <b>Press Secretary: Trump did not inform Putin of strike plans on Cuba</b>\n\nKremlin spokesman Dmitry Peskov stated that former US President Donald Trump did not notify Russian President Vladimir Putin about plans for strikes against Cuba.\n\nSource: <a href=\"https://tass.ru/politika/28463693\">TASS</a>"
     }
   }
 }
