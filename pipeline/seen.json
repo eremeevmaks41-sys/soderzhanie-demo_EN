@@ -3,6 +3,7 @@
     "fc53c1b27a9b32f3e068127ca169913299edc514": "2026-12-29",
     "d1204f23cadae6288f476ff5b8d762e0d5fc6ce8": "2026-12-29",
     "edb2313736ea526c77e2aa5ac630372f889a8463": "2026-12-29",
+    "ff11a6f291609302e675f985870cca46896e0995": "2026-12-29",
     "50f4e10067a62b29b1612b8cc686056052f4710b": "2026-12-28",
     "4148b27f41055591ae5ea3fc77ffb019adfdf454": "2026-12-28",
     "fa04811861572926d62fa66e4712b4d356472753": "2026-12-28",
@@ -1816,6 +1817,10 @@
     "533": {
       "kind": "photo",
       "text": "⚠️ <b>US strike on Havana in maps and images</b>\n\nSatellite imagery reveals at least one building almost entirely destroyed in the reported strike on Havana.\n\nSource: <a href=\"https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&amp;at_campaign=rss\">BBC</a>"
+    },
+    "534": {
+      "kind": "photo",
+      "text": "⚖️ <b>US defends Cuba strike at emergency UN meeting</b>\n\nUN Secretary General António Guterres accused the US of breaching international law following a strike on Cuba, as China and Russia fiercely criticized the action at an emergency UN session.\n\nSource: <a href=\"https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&amp;at_campaign=rss\">BBC</a>"
     }
   }
 }
