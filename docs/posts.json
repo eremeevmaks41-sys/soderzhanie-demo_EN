@@ -1,11 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T19:15:49+03:00",
+  "updated_at": "2026-12-29T04:44:31+03:00",
   "channel": {
     "name": "Daily News Digest",
     "url": "https://t.me/daily_news_digest_en"
   },
   "posts": [
+    {
+      "id": 531,
+      "date": "2026-12-29",
+      "time": "04:33",
+      "title": "21 flights delayed at Novosibirsk airport",
+      "preview": "More than two dozen flights are arriving late at Novosibirsk Tolmachevo airport on Tuesday, according to online flight board data.",
+      "tags": [
+        "#russia",
+        "#transport"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest_en/531",
+      "src": "https://www.interfax.ru/russia/1139500"
+    },
     {
       "id": 530,
       "date": "2026-12-28",

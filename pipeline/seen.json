@@ -1,5 +1,6 @@
 {
   "seen": {
+    "fc53c1b27a9b32f3e068127ca169913299edc514": "2026-12-29",
     "50f4e10067a62b29b1612b8cc686056052f4710b": "2026-12-28",
     "4148b27f41055591ae5ea3fc77ffb019adfdf454": "2026-12-28",
     "fa04811861572926d62fa66e4712b4d356472753": "2026-12-28",
@@ -1801,6 +1802,10 @@
     "530": {
       "kind": "photo",
       "text": "🌍 <b>From Roosevelt to Trump, what’s behind the US’ anti-Cuba policy?</b>\n\nThe United States has maintained a longstanding anti-Cuba policy and sought control over the island, spanning from the Roosevelt era to the Trump administration.\n\nSource: <a href=\"https://www.aljazeera.com/news/2026/12/28/from-roosevelt-to-trump-whats-behind-the-us-anti-cuba-policy?traffic_source=rss\">Al Jazeera</a>"
+    },
+    "531": {
+      "kind": "photo",
+      "text": "✈️ <b>21 flights delayed at Novosibirsk airport</b>\n\nMore than two dozen flights are arriving late at Novosibirsk Tolmachevo airport on Tuesday, according to online flight board data.\n\nSource: <a href=\"https://www.interfax.ru/russia/1139500\">Interfax</a>"
     }
   }
 }
