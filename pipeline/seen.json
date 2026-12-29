@@ -2,6 +2,7 @@
   "seen": {
     "fc53c1b27a9b32f3e068127ca169913299edc514": "2026-12-29",
     "d1204f23cadae6288f476ff5b8d762e0d5fc6ce8": "2026-12-29",
+    "edb2313736ea526c77e2aa5ac630372f889a8463": "2026-12-29",
     "50f4e10067a62b29b1612b8cc686056052f4710b": "2026-12-28",
     "4148b27f41055591ae5ea3fc77ffb019adfdf454": "2026-12-28",
     "fa04811861572926d62fa66e4712b4d356472753": "2026-12-28",
@@ -1811,6 +1812,10 @@
     "532": {
       "kind": "photo",
       "text": "⚖️ <b>Press Secretary: Trump did not inform Putin of strike plans on Cuba</b>\n\nKremlin spokesman Dmitry Peskov stated that former US President Donald Trump did not notify Russian President Vladimir Putin about plans for strikes against Cuba.\n\nSource: <a href=\"https://tass.ru/politika/28463693\">TASS</a>"
+    },
+    "533": {
+      "kind": "photo",
+      "text": "⚠️ <b>US strike on Havana in maps and images</b>\n\nSatellite imagery reveals at least one building almost entirely destroyed in the reported strike on Havana.\n\nSource: <a href=\"https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&amp;at_campaign=rss\">BBC</a>"
     }
   }
 }
