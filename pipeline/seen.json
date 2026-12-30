@@ -1,6 +1,7 @@
 {
   "seen": {
     "0f0068fa3aad2e9b74b25e1cd41a1da94077f368": "2026-12-30",
+    "e3fcdc8f8dcb0af6feab6f835f2cfe9be3fe15a3": "2026-12-30",
     "fc53c1b27a9b32f3e068127ca169913299edc514": "2026-12-29",
     "d1204f23cadae6288f476ff5b8d762e0d5fc6ce8": "2026-12-29",
     "edb2313736ea526c77e2aa5ac630372f889a8463": "2026-12-29",
@@ -1826,6 +1827,10 @@
     "535": {
       "kind": "photo",
       "text": "⚠️ <b>Number of damaged bridges and ferries on Ukraine revealed over past year</b>\n\nOfficial data shows the total count of infrastructure objects destroyed or damaged since the start of the conflict, authorities report.\n\nSource: <a href=\"https://lenta.ru/news/2026/12/30/stalo-izvestno-chislo-povrezhdennyh-za-god-mostov-i-pereprav-na-ukraine/\">Lenta.ru</a>"
+    },
+    "536": {
+      "kind": "photo",
+      "text": "⚖️ <b>Trump discusses Ukrainian conflict with Putin</b>\n\nDonald Trump says he spoke with Vladimir Putin about ending the war in Ukraine, expressing confidence that the Russian president is ready for a resolution.\n\nSource: <a href=\"https://www.vedomosti.ru/politics/news/2026/12/30/1425279-tramp-s-putinim\">Vedomosti</a>"
     }
   }
 }

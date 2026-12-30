@@ -1,11 +1,26 @@
 {
   "version": 1,
-  "updated_at": "2026-12-30T08:58:38+03:00",
+  "updated_at": "2026-12-30T17:00:48+03:00",
   "channel": {
     "name": "Daily News Digest",
     "url": "https://t.me/daily_news_digest_en"
   },
   "posts": [
+    {
+      "id": 536,
+      "date": "2026-12-30",
+      "time": "16:59",
+      "title": "Trump discusses Ukrainian conflict with Putin",
+      "preview": "Donald Trump says he spoke with Vladimir Putin about ending the war in Ukraine, expressing confidence that the Russian president is ready for a resolution.",
+      "tags": [
+        "#russia",
+        "#politics",
+        "#conflict"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest_en/536",
+      "src": "https://www.vedomosti.ru/politics/news/2026/12/30/1425279-tramp-s-putinim"
+    },
     {
       "id": 535,
       "date": "2026-12-30",
