@@ -1,5 +1,6 @@
 {
   "seen": {
+    "ba05108a1c9f40fe79ed87c0a1617dd78a9c4d16": "2026-12-31",
     "0f0068fa3aad2e9b74b25e1cd41a1da94077f368": "2026-12-30",
     "e3fcdc8f8dcb0af6feab6f835f2cfe9be3fe15a3": "2026-12-30",
     "c9532ae3c62b75d249f34f3f842962fc6742dcbe": "2026-12-30",
@@ -1836,6 +1837,10 @@
     "537": {
       "kind": "photo",
       "text": "⚠️ <b>Ukraine strikes apartment building in Antracite, LPR</b>\n\nArmed forces of Ukraine attacked a residential building in Antracite, Luhansk People&#x27;s Republic, causing casualties, regional head Leonid Pasetchnik reported. The strike occurred just two hours before a New Year ceasefire was due to begin.\n\n• Residential building hit in Antracite, LPR\n• Casualties reported following the attack\n• Strike happened hours before scheduled ceasefire\n\nSource: <a href=\"https://www.interfax.ru/russia/1139889\">Interfax</a>"
+    },
+    "538": {
+      "kind": "photo",
+      "text": "⚠️ <b>US AWACS jet conducts hours-long flight near Cuba</b>\n\nA US Air Force E-3C Sentry AWACS aircraft flew for several hours near Cuba on Thursday, according to flight tracking data. The long-range radar plane&#x27;s presence off the island underscores ongoing aerial monitoring in the region.\n\nSource: <a href=\"https://www.interfax.ru/world/1139904\">Interfax</a>"
     }
   }
 }
