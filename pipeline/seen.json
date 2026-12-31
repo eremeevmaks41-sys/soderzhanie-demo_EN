@@ -1,6 +1,7 @@
 {
   "seen": {
     "ba05108a1c9f40fe79ed87c0a1617dd78a9c4d16": "2026-12-31",
+    "20ed6ef775f00e4ea7759572d39421cc946d61a2": "2026-12-31",
     "0f0068fa3aad2e9b74b25e1cd41a1da94077f368": "2026-12-30",
     "e3fcdc8f8dcb0af6feab6f835f2cfe9be3fe15a3": "2026-12-30",
     "c9532ae3c62b75d249f34f3f842962fc6742dcbe": "2026-12-30",
@@ -1841,6 +1842,10 @@
     "538": {
       "kind": "photo",
       "text": "⚠️ <b>US AWACS jet conducts hours-long flight near Cuba</b>\n\nA US Air Force E-3C Sentry AWACS aircraft flew for several hours near Cuba on Thursday, according to flight tracking data. The long-range radar plane&#x27;s presence off the island underscores ongoing aerial monitoring in the region.\n\nSource: <a href=\"https://www.interfax.ru/world/1139904\">Interfax</a>"
+    },
+    "539": {
+      "kind": "photo",
+      "text": "🏛️ <b>ANC&#x27;s political dominance in South Africa continues to fade</b>\n\nThe African National Congress is facing a decline in power following poor results in recent local elections. Voters have expressed frustration over corruption and the failure to improve basic living conditions.\n\n• Voters cited water and power cuts, potholes, and uncollected rubbish as key issues\n• The party faces high crime and unemployment rates alongside corruption allegations\n• The ANC is scheduled to choose a new leader next year\n\nSource: <a href=\"https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading\">The Guardian</a>"
     }
   }
 }
