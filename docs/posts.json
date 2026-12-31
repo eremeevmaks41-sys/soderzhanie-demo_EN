@@ -1,11 +1,25 @@
 {
   "version": 1,
-  "updated_at": "2026-12-31T15:08:04+03:00",
+  "updated_at": "2026-12-31T23:51:48+03:00",
   "channel": {
     "name": "Daily News Digest",
     "url": "https://t.me/daily_news_digest_en"
   },
   "posts": [
+    {
+      "id": 540,
+      "date": "2026-12-31",
+      "time": "23:39",
+      "title": "US Special Envoy Kushner hopes for civilian exchanges between Ukraine and Russia in 2027",
+      "preview": "US Special Envoy Jared Kushner expressed hope for civilian exchanges between Ukraine and Russia in 2027. Ukraine has so far returned 10 Russian civilian persons.",
+      "tags": [
+        "#russia",
+        "#politics"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest_en/540",
+      "src": "https://www.interfax.ru/russia/1140000"
+    },
     {
       "id": 539,
       "date": "2026-12-31",
