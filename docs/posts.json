@@ -1,11 +1,26 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T15:34:00+03:00",
+  "updated_at": "2027-01-02T00:15:05+03:00",
   "channel": {
     "name": "Daily News Digest",
     "url": "https://t.me/daily_news_digest_en"
   },
   "posts": [
+    {
+      "id": 543,
+      "date": "2027-01-01",
+      "time": "23:41",
+      "title": "Goma residents cling to hope for 2027 amid persistent insecurity",
+      "preview": "Residents of Goma welcomed the new year with hope for peace despite ongoing conflict and a deepening humanitarian crisis.",
+      "tags": [
+        "#worldnews",
+        "#society",
+        "#conflict"
+      ],
+      "kind": "photo",
+      "url": "https://t.me/daily_news_digest_en/543",
+      "src": "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss"
+    },
     {
       "id": 542,
       "date": "2027-01-01",
