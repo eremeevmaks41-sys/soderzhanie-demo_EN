@@ -1,6 +1,7 @@
 {
   "seen": {
     "302d2c27ec7d4b9d90b4d4bc8aa8e86ff25c1fd8": "2027-01-01",
+    "8717f197596397c60efa2d424ffc2b3f4d8bfa2e": "2027-01-01",
     "ba05108a1c9f40fe79ed87c0a1617dd78a9c4d16": "2026-12-31",
     "20ed6ef775f00e4ea7759572d39421cc946d61a2": "2026-12-31",
     "731d9c8cde2d13a9289f2eb4ba07ac9e4f5419e8": "2026-12-31",
@@ -1856,6 +1857,10 @@
     "541": {
       "kind": "photo",
       "text": "✈️ <b>US tanker planes arrive in Tel Aviv</b>\n\nAmerican tanker aircraft have landed in Tel Aviv, with several arriving within the last hour, according to Fox News correspondent Tracy Yingst.\n\nSource: <a href=\"https://www.interfax.ru/world/1140019\">Interfax</a>"
+    },
+    "542": {
+      "kind": "photo",
+      "text": "💰 <b>Trump raises tariffs on Canadian cars and parts to 35%</b>\n\nU.S. President Donald Trump has increased duties on Canadian vehicles and auto parts to 35 percent, escalating trade tensions between the two neighbors.\n\nSource: <a href=\"https://www.vedomosti.ru/politics/news/2027/01/01/1425513-tramp-povisil\">Vedomosti</a>"
     }
   }
 }
