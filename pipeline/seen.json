@@ -1,5 +1,6 @@
 {
   "seen": {
+    "302d2c27ec7d4b9d90b4d4bc8aa8e86ff25c1fd8": "2027-01-01",
     "ba05108a1c9f40fe79ed87c0a1617dd78a9c4d16": "2026-12-31",
     "20ed6ef775f00e4ea7759572d39421cc946d61a2": "2026-12-31",
     "731d9c8cde2d13a9289f2eb4ba07ac9e4f5419e8": "2026-12-31",
@@ -1851,6 +1852,10 @@
     "540": {
       "kind": "photo",
       "text": "🌍 <b>US Special Envoy Kushner hopes for civilian exchanges between Ukraine and Russia in 2027</b>\n\nUS Special Envoy Jared Kushner expressed hope for civilian exchanges between Ukraine and Russia in 2027. Ukraine has so far returned 10 Russian civilian persons.\n\nSource: <a href=\"https://www.interfax.ru/russia/1140000\">Interfax</a>"
+    },
+    "541": {
+      "kind": "photo",
+      "text": "✈️ <b>US tanker planes arrive in Tel Aviv</b>\n\nAmerican tanker aircraft have landed in Tel Aviv, with several arriving within the last hour, according to Fox News correspondent Tracy Yingst.\n\nSource: <a href=\"https://www.interfax.ru/world/1140019\">Interfax</a>"
     }
   }
 }
