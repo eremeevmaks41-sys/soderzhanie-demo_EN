@@ -1,6 +1,7 @@
 {
   "seen": {
     "bbae97eda70ea94220b9afde40e925211f140030": "2027-01-02",
+    "49c7eb553317f5271132933d14da6023047b62cd": "2027-01-02",
     "302d2c27ec7d4b9d90b4d4bc8aa8e86ff25c1fd8": "2027-01-01",
     "8717f197596397c60efa2d424ffc2b3f4d8bfa2e": "2027-01-01",
     "1ebe5031ca8d98a2d88a87c23545f24b23992e13": "2027-01-01",
@@ -1876,6 +1877,10 @@
     "545": {
       "kind": "photo",
       "text": "⚠️ <b>DR Congo agrees one-month ceasefire with rebel groups</b>\n\nThe Democratic Republic of the Congo government and rebel groups have agreed to a one-month ceasefire in the country&#x27;s east, where conflict has hindered efforts to contain a deadly Ebola outbreak. The humanitarian pause, involving the Front for the Refoundation of the Nation, came into force late on Thursday and covers North Kivu and…\n\n• Conflict in eastern DR Congo has complicated Ebola containment efforts\n• Ceasefire involves rebel alliance Front for the Refoundation of the Nation\n\nSource: <a href=\"https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups\">The Guardian</a>"
+    },
+    "546": {
+      "kind": "photo",
+      "text": "⚖️ <b>Jeremy Bowen: This war lacks clear strategic objectives</b>\n\nBBC&#x27;s Jeremy Bowen questions the purpose of the renewed US and Israeli campaign against Iran, noting that successful wars require defined goals. The analysis comes as the conflict escalates, but the endgame remains unclear.\n\nSource: <a href=\"https://www.bbc.co.uk/news/articles/c5399x2vlkvwo?at_medium=RSS&amp;at_campaign=rss\">BBC</a>"
     }
   }
 }
