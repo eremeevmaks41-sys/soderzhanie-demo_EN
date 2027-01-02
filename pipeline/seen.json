@@ -1,5 +1,6 @@
 {
   "seen": {
+    "bbae97eda70ea94220b9afde40e925211f140030": "2027-01-02",
     "302d2c27ec7d4b9d90b4d4bc8aa8e86ff25c1fd8": "2027-01-01",
     "8717f197596397c60efa2d424ffc2b3f4d8bfa2e": "2027-01-01",
     "1ebe5031ca8d98a2d88a87c23545f24b23992e13": "2027-01-01",
@@ -1866,6 +1867,10 @@
     "543": {
       "kind": "photo",
       "text": "⚠️ <b>Goma residents cling to hope for 2027 amid persistent insecurity</b>\n\nResidents of Goma welcomed the new year with hope for peace despite ongoing conflict and a deepening humanitarian crisis.\n\nSource: <a href=\"https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss\">Al Jazeera</a>"
+    },
+    "544": {
+      "kind": "photo",
+      "text": "⚖️ <b>Former Iranian nuclear negotiator Saeed Jalili killed in US and Israel strikes on Iran</b>\n\nSaeed Jalili, a former senior Iranian nuclear negotiator, was killed during strikes by the United States and Israel on Iran on Saturday, according to Press TV. The attack marks a significant loss for Tehran&#x27;s nuclear diplomacy team.\n\nSource: <a href=\"https://www.interfax.ru/world/1140104\">Interfax</a>"
     }
   }
 }
